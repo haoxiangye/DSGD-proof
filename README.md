@@ -1,1 +1,1 @@
-This repository contains our paper “Understanding Generalization in Decentralized Learning: A Time-Uniform and Topology-Aware Analysis” submitted to ICASSP 2026, together with its supplementary material, which provides complete proofs. 
+This repository contains our paper “Understanding Generalization in Decentralized Learning: A Time-Uniform and Topology-Aware Analysis”, submitted to ICASSP 2026, along with the supplementary material that provides the complete proofs.
